@@ -93,6 +93,7 @@ To develop a new custom pipeline,
   - [output]: power, dynamic_power
   - [model_name]: produced model name; one pipeline can produce multiple model. For example, scikit-pipeline can produce `linear regression`, `polynomial regression`, `gradient boosting regression` and `KNN regression` at the same time.
 - implement estimator to apply each output
+- test/validation of new pipeline
 - ...
 
 
