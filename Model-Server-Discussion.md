@@ -87,7 +87,7 @@ To develop a new custom pipeline,
    ```
    using corresponding dataframe from prom_client[usage_query][usage_metrics], prom_client[system_query][system_metrics]
 
-TO-DO:
+:warning: TO-DO:
 - set model path to [output]/[input]/[model name] (current: [input]/[model_name])
   - [input]: Full, WorkloadOnly, CgroupOnly, CounterOnly, KubeletOnly
   - [output]: power, dynamic_power
