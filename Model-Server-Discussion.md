@@ -85,6 +85,14 @@ To develop a new custom pipeline,
    ```go
        def train(self, prom_client):
    ```
-   prom_client[query] 
+   using corresponding dataframe from prom_client[usage_query][usage_metrics], prom_client[system_query][system_metrics]
+
+TO-DO:
+- set model path to [output]/[input]/[model name] (current: [input]/[model_name])
+  - [input]: Full, WorkloadOnly, CgroupOnly, CounterOnly, KubeletOnly
+  - [output]: power, dynamic_power
+  - [model_name]: produced model name; one pipeline can produce multiple model. For example, scikit-pipeline can produce `linear regression`, `polynomial regression`, `gradient boosting regression` and `KNN regression` at the same time.
+- implement estimator to apply each output
+- ...
 
 
