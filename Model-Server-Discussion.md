@@ -61,7 +61,7 @@ flowchart LR;
 
 ## performing online training
 #### Training pipeline
-What is it? What are the differences between each one? How to develop a custom pipeline?
+:warning: What is it? What are the differences between each one? 
 ```mermaid
 flowchart LR;
    query-data --> pipelines --> models 
@@ -76,7 +76,7 @@ Each pipeline is composed of different
 - frequency and architecture is not reported: ML power model pipelines cannot be trained
 - only some usage measurements are enabled: only the pipelines that relies on those measurements are activated
 
-
+:warning: How to develop a custom pipeline?
 To develop a new custom pipeline, 
 1. define pipeline 
    - input (usage metrics (e.g., cpu_cycles) + system metrics (e.g., frequency, architecture)) 
