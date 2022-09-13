@@ -55,9 +55,10 @@ flowchart LR;
     | approach | pros | cons |
     |---|---|---|
     |API Route| - no third-party dependency | - need to handle synchronization ourselve for up-to-date model after trainning
-    | | - need to optimize data (model) transmission ourselves|
-    | | - data passing through the network stack even within the same node|
+    | | | - need to optimize data (model) transmission ourselves|
+    | | | - data passing through the network stack even within the same node|
     |Shared storage|- leave file synchronisation works to mature shared storage system | - require third-party setup (and might have potential overhead on cluster)
+    | | | - not scale with some storage system |
 
 ## performing online training
 #### Training pipeline
@@ -93,7 +94,13 @@ To develop a new custom pipeline,
   - [output]: power, dynamic_power
   - [model_name]: produced model name; one pipeline can produce multiple model. For example, scikit-pipeline can produce `linear regression`, `polynomial regression`, `gradient boosting regression` and `KNN regression` at the same time.
 - implement estimator to apply each output
+- implement API routes for ML archieve
 - test/validation of new pipeline
+- support large model with s3/COS link
+- distributed training cluster
+- h5, savedModel, tflite
+- extend API route for ml-based model, for node, for pod
+- shared storage (future)
 - ...
 
 
